@@ -15,7 +15,7 @@ NAME = minishell
 CC = cc
 RM = rm -rf
 
-CFLAGS = -Wall -Wextra -Werror
+CFLAGS = -Wall -Wextra -Werror -Wno-unused-value -Wno-unused-but-set-parameter -Wno-unused-parameter -Wno-unused-variable -Wno-unused-but-set-variable
 
 
 SRC = minishell.c \

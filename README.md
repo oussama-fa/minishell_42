@@ -71,6 +71,40 @@ Minishell executes a cycle of:
 
 ## 📦 Installation
 
+### Dependencies
+
+This project requires the following to build and run:
+
+- **C compiler** (`cc` / `gcc` / `clang`)
+- **make**
+- **GNU Readline** development headers (`readline/readline.h`, `readline/history.h`)
+
+Install them on your system:
+
+**Debian / Ubuntu:**
+```bash
+sudo apt-get update
+sudo apt-get install -y build-essential libreadline-dev
+```
+
+**Fedora / RHEL:**
+```bash
+sudo dnf install -y gcc make readline-devel
+```
+
+**Arch Linux:**
+```bash
+sudo pacman -S --needed base-devel readline
+```
+
+**macOS (Homebrew):**
+```bash
+brew install readline
+```
+> On macOS you may need to add readline to your path, e.g. `export CPATH=/opt/homebrew/opt/readline/include` and `export LIBRARY_PATH=/opt/homebrew/opt/readline/lib`.
+
+### Build
+
 ```bash
 # Clone the repository
 git clone https://github.com/oussama-fa/minishell_42.git
@@ -78,6 +112,17 @@ cd minishell_42
 
 # Compile
 make
+
+# Run
+./minishell
+```
+
+### Clean
+
+```bash
+make clean    # remove object files
+make fclean   # remove object files and binary
+make re       # rebuild from scratch
 ```
 ## 🧪 Usage
 Run the shell:
